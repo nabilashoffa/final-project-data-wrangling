@@ -1,0 +1,7 @@
+dimensi,indikator,before_persen,after_persen,perubahan_persen
+Completeness,Kelengkapan sel (23 kolom utama),99.998,100.0,0.002
+Completeness,Kelengkapan baris (0 missing metadata),99.9848,100.0,0.0152
+Uniqueness,Keunikan baris eksak,100.0,100.0,0.0
+Validity,Validitas domain numerik (aturan keras),99.997,100.0,0.003
+Validity,Validitas format identifier (22 karakter),100.0,100.0,0.0
+Consistency,Konsistensi atribut playlist_id,98.3015,98.3015,0.0
