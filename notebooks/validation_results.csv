@@ -1,0 +1,7 @@
+check_id,kategori_validasi,deskripsi_aturan,kondisi_terpenuhi,status
+VAL_01,Required Columns Exist,Semua 23 kolom wajib dataset awal tersedia,True,PASS
+VAL_02,Data Types Correct,Kolom numerik utama bertipe numerik & flag invalid_audio_record bertipe boolean,True,PASS
+VAL_03,Domain Constraints Satisfied,"Fitur audio [0,1], popularity [0,100], tempo_for_analysis > 0, duration_ms > 0",True,PASS
+VAL_04,Identifiers Valid & No Exact Duplicates,0 duplikat eksak & seluruh track_id/playlist_id sesuai format 22 karakter alfanumerik,True,PASS
+VAL_05,Derived Variables Internally Consistent,Jumlah NaN di tempo_for_analysis sama persis dengan jumlah flag invalid_audio_record,True,PASS
+VAL_06,Structure & Completeness Preserved,Jumlah baris tetap 32.833 (konservatif) & 0 missing value tersisa pada metadata utama,True,PASS
