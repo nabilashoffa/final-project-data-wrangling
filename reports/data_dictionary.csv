@@ -1,0 +1,24 @@
+﻿Variabel,Tipe Data,Klasifikasi,Deskripsi,Expected Values
+track_id,object,Identifier,ID lagu pada Spotify.,ID teks dan tidak kosong.
+track_name,object,Teks / nominal,Judul lagu.,Teks; dapat missing pada data sumber.
+track_artist,object,Teks / nominal,Nama artis atau penyanyi.,Teks; dapat missing pada data sumber.
+track_popularity,int64,Numerik diskrit,Skor popularitas lagu.,Bilangan 0–100.
+track_album_id,object,Identifier,ID album pada Spotify.,ID teks dan tidak kosong.
+track_album_name,object,Teks / nominal,Nama album.,Teks; dapat missing pada data sumber.
+track_album_release_date,object,Tanggal (disimpan sebagai teks),Tanggal atau tahun rilis album.,"YYYY, YYYY-MM, atau YYYY-MM-DD."
+playlist_name,object,Teks / nominal,Nama playlist tempat lagu tercatat.,Teks nama playlist.
+playlist_id,object,Identifier,ID playlist pada Spotify.,ID teks dan tidak kosong.
+playlist_genre,object,Kategorikal / nominal,Genre utama playlist.,"edm, latin, pop, r&b, rap, atau rock."
+playlist_subgenre,object,Kategorikal / nominal,Subgenre playlist.,Kategori subgenre berbentuk teks.
+danceability,float64,Numerik kontinu,Skor kemudahan lagu untuk ditarikan.,Numerik pada rentang 0–1.
+energy,float64,Numerik kontinu,Skor intensitas dan aktivitas lagu.,Numerik pada rentang 0–1.
+key,int64,Kategorikal (0–11),Kelas nada dasar lagu.,Bilangan bulat 0–11.
+loudness,float64,Numerik kontinu,Tingkat loudness lagu dalam dB.,Numerik dalam dB.
+mode,int64,Kategorikal biner (0/1),Jenis mode musik: mayor atau minor.,Bilangan 0 atau 1.
+speechiness,float64,Numerik kontinu,Skor keberadaan kata-kata yang diucapkan.,Numerik pada rentang 0–1.
+acousticness,float64,Numerik kontinu,Skor tingkat akustik lagu.,Numerik pada rentang 0–1.
+instrumentalness,float64,Numerik kontinu,Skor kemungkinan lagu bersifat instrumental.,Numerik pada rentang 0–1.
+liveness,float64,Numerik kontinu,Skor kemungkinan lagu direkam secara live.,Numerik pada rentang 0–1.
+valence,float64,Numerik kontinu,Skor suasana musikal yang positif.,Numerik pada rentang 0–1.
+tempo,float64,Numerik kontinu,Tempo lagu dalam BPM.,Numerik lebih besar dari 0 BPM.
+duration_ms,int64,Numerik (milidetik),Durasi lagu dalam milidetik.,Bilangan positif dalam milidetik.
