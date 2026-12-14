@@ -338,7 +338,22 @@ jupyter notebook
 
 Notebook publikasi merangkum alur proyek Task A–D dan menyajikan analisis eksploratif Task E berdasarkan `spotify_processed.csv`.
 
-**Link Kaggle:** [TODO: tempel link Kaggle]
+**Link Kaggle:** (https://github.com/nabilashoffa/final-project-data-wrangling)
+
+---
+
+## 8. Pengungkapan Penggunaan AI
+
+Dalam proses pengerjaan proyek ini, tim memanfaatkan teknologi kecerdasan buatan (AI), termasuk ChatGPT, Gemini, Claude sebagai alat bantu pendukung. Penggunaan AI mencakup beberapa hal berikut:
+
+- Membantu memahami konsep dan tahapan data wrangling.
+- Memberikan referensi dalam penyusunan dan perbaikan kode Python.
+- Membantu mengidentifikasi serta mengatasi kesalahan (*debugging*) selama proses pengerjaan.
+- Mendukung penyusunan dokumentasi, penjelasan metodologi, dan interpretasi hasil analisis.
+
+Setiap saran atau keluaran yang dihasilkan oleh AI tidak diterapkan secara langsung tanpa pemeriksaan. Tim melakukan peninjauan, penyesuaian, serta pengujian melalui eksekusi kode dan validasi terhadap dataset yang digunakan.
+
+Seluruh keputusan pengolahan data, pemeriksaan hasil, interpretasi analisis, dan tanggung jawab atas hasil akhir proyek tetap berada pada anggota tim.
 
 ---
 
