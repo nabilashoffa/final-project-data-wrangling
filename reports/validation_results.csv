@@ -1,0 +1,8 @@
+check_id,kategori_validasi,kondisi_terpenuhi,deskripsi_aturan,status
+VAL_01,Required Columns Exist,True,Kolom sumber dan variabel turunan utama tersedia.,PASS
+VAL_02,Data Types Correct,True,release_year numerik; key/mode category; seluruh flag boolean.,PASS
+VAL_03,Domain Constraints Satisfied,True,Audio 0–1; popularity 0–100; key 0–11; mode 0/1; tempo analisis positif; durasi positif.,PASS
+VAL_04,Identifiers & Composite Key Valid,True,"ID track, album, playlist 22 karakter; 0 duplikat eksak dan 0 duplikat kunci 3 kolom.",PASS
+VAL_05,Derived Variables Internally Consistent,True,tempo_original sesuai tempo; tempo=0 ditandai dan menjadi NaN hanya pada tempo_for_analysis; release_year konsisten.,PASS
+VAL_06,Structure & Metadata Completeness Preserved,True,Jumlah baris sama dengan raw; metadata utama diisi placeholder dan ditandai.,PASS
+VAL_07,Quality Flags Consistent,True,Flag outlier bertipe boolean dan popularity_zero konsisten dengan nilai popularity.,PASS
