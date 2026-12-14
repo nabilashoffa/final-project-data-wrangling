@@ -1,0 +1,8 @@
+dimensi,indikator,before_persen,after_persen,perubahan_persen
+Completeness,1. Kelengkapan Sel (Cell Completeness),99.998,100.0,0.002
+Completeness,2. Kelengkapan Baris (Row Completeness),99.9848,100.0,0.0152
+Uniqueness,3. Keunikan Baris Eksak (Exact Row Uniqueness),100.0,100.0,0.0
+Uniqueness,4. Keunikan Pasangan Track-Playlist (2-column pair),98.2274,98.2274,0.0
+Validity,5. Validitas Aturan Domain (Domain Validity),99.997,100.0,0.003
+Consistency,6. Konsistensi Format Tanggal (YYYY-MM-DD),94.2558,94.2558,0.0
+Consistency,7. Konsistensi Atribut Playlist (Playlist Consistency),98.3015,98.3015,0.0
